@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #172033;
+            background: linear-gradient(135deg, #eef2ff 0%, #fdf2f8 100%);
+        }
+
+        .about-card {
+            width: min(520px, calc(100% - 32px));
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 50px rgba(79, 70, 229, 0.15);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(32px, 8vw, 48px);
+        }
+
+        .subtitle {
+            margin: 0 0 28px;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        ul {
+            display: grid;
+            gap: 12px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        li {
+            padding: 16px 18px;
+            border-radius: 14px;
+            background: #f5f3ff;
+            border-left: 4px solid #7c3aed;
+            font-weight: 700;
+        }
+
+        @media (max-width: 480px) {
+            .about-card {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="about-card">
+        <h1>Biz haqımızda</h1>
+        <p class="subtitle">Komanda a'zaları</p>
+        <ul>
+            {% for at in datas %}
+            <li>{{ at }}</li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>
