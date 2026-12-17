@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090b14">
-  <title>Yangi a'zo qo'shish</title>
+  <title>Yangi tovar qo'shish</title>
   <style>
     * {
       box-sizing: border-box;
@@ -184,22 +184,22 @@
   <main class="page">
     <a class="back-link" href="/">&#8592; Bosh sahifaga qaytish</a>
     <section class="card" aria-labelledby="page-title">
-      <span class="eyebrow"><span aria-hidden="true"></span> Yangi ma'lumot</span>
-      <h1 id="page-title">A'zo qo'shish</h1>
-      <p class="subtitle">Quyidagi ma'lumotlarni kiriting va yangi a'zoni ro'yxatga qo'shing.</p>
+      <span class="eyebrow"><span aria-hidden="true"></span> Yangi tovar</span>
+      <h1 id="page-title">Tovar qo'shish</h1>
+      <p class="subtitle">Quyidagi ma'lumotlarni kiriting va yangi tovarga qo'shing.</p>
 
       <form method="POST">
         <div class="field">
-          <label for="name">Ism</label>
-          <input id="name" type="text" name="name" placeholder="Ismingizni kiriting" autocomplete="given-name" required>
+          <label for="name">Tovar nomi</label>
+          <input id="name" type="text" name="name" placeholder="Tovar nomini kiriting" required>
         </div>
         <div class="field">
-          <label for="surname">Familiya</label>
-          <input id="surname" type="text" name="surname" placeholder="Familiyangizni kiriting" autocomplete="family-name" required>
+          <label for="price">Narxi</label>
+          <input id="price" type="number" name="price" placeholder="Narxini kiriting" min="0" step="0.01" inputmode="decimal" required>
         </div>
         <div class="field">
-          <label for="age">Yosh</label>
-          <input id="age" type="number" name="age" placeholder="Yoshingizni kiriting" min="1" max="120" inputmode="numeric" required>
+          <label for="info">Ma'lumot</label>
+          <input id="info" type="text" name="info" placeholder="Tovar haqida ma'lumot kiriting" required>
         </div>
         <button type="submit">Saqlash <span aria-hidden="true">&#8594;</span></button>
       </form>
